@@ -1,5 +1,9 @@
 # Tail Atlas
 
+[Explore the C++ replay](https://prashant-ambati.github.io/tail-atlas/#replay) · [Native code and benchmark](native/)
+
+**What happens in the worst 5% of exits?** At 250 ms delay, worst 5% mean cost rises from 1.813 to 4.815 basis points as sell order face increases from $10,000 to $1 million. Each scenario contains 3,539 complete simulated fills. Historical Deribit depth, one hour, January 1, 2024.
+
 How deep could the worst loss from a peak get?
 
 [Open interactive demo](https://prashant-ambati.github.io/tail-atlas/)
