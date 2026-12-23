@@ -1,6 +1,28 @@
 # Tail Atlas
 
-**[Open the study](https://prashant-ambati.github.io/tail-atlas/)** · Set the sliders and replay size, then choose **Copy scenario link** to reproduce that configuration in another browser.
+**[Open application](https://prashant-ambati.github.io/tail-atlas/)** · [Research and validation](https://prashant-ambati.github.io/tail-atlas/research.html) · [Native benchmark](native/)
+
+Simulate 10,000 paths per sampling method, compare drawdown probabilities and inspect actual peak, trough and recovery months for a monthly rebalanced allocation.
+
+[![Workspace preview](workspace.png)](https://prashant-ambati.github.io/tail-atlas/)
+
+## Workflow
+
+Set the block length to one month to reproduce the independent curve with the same seed. Change the block to twelve to preserve clusters within a sampled year. Compare with the half-cash preset.
+
+Cash earns zero. Fractional peak-to-trough losses are converted to USD against the entered reference peak. Confidence selects the nearest-rank percentile. Worst-tail mean averages losses strictly above the rank by sorted index, including ties. Circular blocks wrap at the end. Historical episodes use the supplied series rather than simulated samples. The original research panel uses its own 5,000-path experiment.
+
+Use **Import CSV** to load a single price series (24–2,400 consecutive months). The header must be `Date,Price`, `Date,Close` or `Date,SP500`. Dates must be ISO YYYY-MM-DD, prices positive, ascending by observation date. One row per month. The bundled price index excludes dividends and inflation. [Sample CSV](prices.csv).
+
+Run the analysis after editing inputs. **Save run** stores a copy in local browser storage. **Library** lets you restore, compare or remove saved runs. Export the chart and result table as CSV or print the report. **Export project** includes parameters and any imported prices in a JSON file. Use **Open file** on another device to reproduce the inputs. Keep files containing private data confidential. Clearing browser storage removes saved runs. There is no account sync, price feed or brokerage connection.
+
+## Run locally
+
+Serve the repository root with `python3 -m http.server 8000` and open http://localhost:8000. Run `node --test` with Node 20+. The app uses local modules and bundled fonts. No server-side processing or API keys. Educational analysis only.
+
+## Research archive
+
+The research view uses separate settings. Open it to change the original study inputs, copy a scenario link or inspect the C++ replay.
 
 [Explore the C++ replay](https://prashant-ambati.github.io/tail-atlas/#replay) · [Native code and benchmark](native/)
 
@@ -8,7 +30,7 @@
 
 How deep could the worst loss from a peak get?
 
-[Open interactive demo](https://prashant-ambati.github.io/tail-atlas/)
+[Open research view](https://prashant-ambati.github.io/tail-atlas/research.html)
 
 Each curve summarizes 5,000 simulated paths. Breach rate uses your threshold and the block sample. Set block length to one to align both curves. Large losses are measured from the highest prior monthly wealth.
 
