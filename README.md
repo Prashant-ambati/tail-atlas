@@ -1,6 +1,6 @@
 # Tail Atlas
 
-**[Open application](https://prashant-ambati.github.io/tail-atlas/)** · [Research and validation](https://prashant-ambati.github.io/tail-atlas/research.html) · [Native benchmark](native/)
+[Standalone showcase](https://prashant-ambati.github.io/tail-atlas/showcase/) · **[Open application](https://prashant-ambati.github.io/tail-atlas/)** · [Research and validation](https://prashant-ambati.github.io/tail-atlas/research.html) · [Native benchmark](native/)
 
 Simulate 10,000 paths per sampling method, compare drawdown probabilities and inspect actual peak, trough and recovery months for a monthly rebalanced allocation.
 
